@@ -1,0 +1,78 @@
+.navbar{
+  width:100%;
+  background:#0f172a;
+  padding:16px 0;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* Container */
+
+.navbar-container{
+  width:90%;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* Logo */
+
+.logo h2{
+  color:white;
+  font-size:22px;
+  font-weight:600;
+  letter-spacing:0.5px;
+}
+
+/* Nav Links */
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:35px;
+}
+
+/* Nav Items */
+
+.nav-item{
+  text-decoration:none;
+  color:#cbd5f5;
+  font-size:15px;
+  font-weight:500;
+  position:relative;
+  transition:all 0.3s ease;
+}
+
+/* Hover animation */
+
+.nav-item::after{
+  content:"";
+  position:absolute;
+  width:0%;
+  height:2px;
+  bottom:-5px;
+  left:0;
+  background:#38bdf8;
+  transition:0.3s;
+}
+
+.nav-item:hover{
+  color:white;
+}
+
+.nav-item:hover::after{
+  width:100%;
+}
+
+/* Active Link */
+
+.nav-item.active{
+  color:#38bdf8;
+}
+
+.nav-item.active::after{
+  width:100%;
+}

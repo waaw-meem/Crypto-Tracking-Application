@@ -1,0 +1,41 @@
+.app-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 30px 20px;
+}
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.header h1 {
+  font-size: 32px;
+  font-weight: 600;
+}
+.header p {
+  color: #94a3b8;
+  margin-top: 6px;
+}
+.loading {
+  text-align: center;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 8px;
+}
+.pagination button {
+  padding: 6px 12px;
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  color: #cbd5f5;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.pagination button:hover {
+  background: #2563eb;
+}
+.active-page {
+  background: #2563eb;
+  color: white;
+}

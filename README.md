@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+# Crypto Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Professional, real-time crypto monitoring dashboard built with React.
 
-## Available Scripts
+## 📌 Project Overview
 
-In the project directory, you can run:
+`crypto-tracker` is a single-page React app that provides:
+- Real-time market data for top cryptocurrencies
+- Search and filtering by name/symbol
+- Price trend charts
+- Responsive card-based list layout
+- Built with `Create React App`, `Context API`, and custom hooks
 
-### `npm start`
+## 🚀 Key Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Live data fetching via custom API client (`/src/api/crypto.jsx`)
+- Responsive UI components:
+  - `Navbar`
+  - `SearchBar`
+  - `CryptoList`
+  - `CryptoCard`
+  - `Chart`
+  - `Modal`
+- Global state management in `CryptoContext` (loading, favorites, selected coin)
+- Reusable data hooks in `src/hook/useCrypto.jsx`
+- CSS modules for component-driven styles
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧩 Architecture
 
-### `npm test`
+- `src/index.js`: app entry point
+- `src/App.js`: root component + layout structure
+- `src/pages/Home.jsx`: main dashboard page
+- `src/components/*`: UI building blocks
+- `src/context/CryptoContext.jsx`: provider + context state
+- `src/api/crypto.jsx`: network layer (API calls)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ⚙️ Getting Started
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js (16+ recommended)
+- npm (or `yarn`)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Install Dependencies
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+cd "c:\\Users\\wali\\Desktop\\Important Folders\\Projects\\crypto-tracker"
+npm install
+```
 
-### `npm run eject`
+### Run in Development
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Open http://localhost:3000 to view the app.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Build for Production
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm run build
+```
 
-## Learn More
+Outputs optimized files to `build/`.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Test
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+No tests are currently configured, but you can scaffold with:
 
-### Code Splitting
+```bash
+npm test
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🛠️ Customization
 
-### Analyzing the Bundle Size
+- Adjust API endpoint and request options in `src/api/crypto.jsx`
+- Expand context state in `src/context/CryptoContext.jsx` for favorites / UI preferences
+- Add new dashboards or quote sources in `src/pages/Home.jsx`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📁 Folder Structure
 
-### Making a Progressive Web App
+```
+public/
+  index.html
+  manifest.json
+  robots.txt
+src/
+  api/
+    crypto.jsx
+  components/
+    Chart.jsx
+    CryptoCard.jsx
+    CryptoList.jsx
+    Loader.jsx
+    Modal.jsx
+    Navbar.jsx
+    SearchBar.jsx
+  context/
+    CryptoContext.jsx
+  hook/
+    useCrypto.jsx
+  pages/
+    Home.jsx
+  App.js
+  index.js
+  index.css
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🧪 Recommended Enhancements
 
-### Advanced Configuration
+- Add unit tests with Jest and React Testing Library
+- Add TypeScript for stronger typing
+- Implement pagination and / or infinite scroll
+- Add user preferences/favorites to localStorage
+- Add GraphQL or WebSocket live updates
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📬 Contact
 
-### Deployment
+For questions or contributions, please open an issue or pull request.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
